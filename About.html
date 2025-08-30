@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    * {
+        margin: 0;
+        padding: 0;
+        }
+    .header {
+        background: skyblue;
+        padding: 30px;
+        text-align: center;
+        font-size: large;
+        font-family: Arial, Helvetica, sans-serif;
+
+
+    }
+    .footer {
+        background: skyblue;
+        padding: 70px;
+        font-family: Arial, Helvetica, sans-serif;
+        display: flex;
+        justify-content:space-between;
+
+
+    }
+    .menu-bar{
+        background: green;
+        display: flex;              
+        list-style: none;           
+        margin: 0;                 
+        padding: 0           
+        gap: 10px;
+        justify-content: center;
+    }
+    .menu-bar a{
+        text-decoration: none;
+    }
+    .menu-bar li{
+        
+        color: white;
+        padding: 10px 15px;
+        border-radius: 5px;
+    }
+    .main{
+        display: flex;
+        height: 400px;
+        justify-content: center;
+    }
+    
+    .main-content{
+        width: 100%;
+        margin: auto;
+        text-align: center;
+        
+    }
+    
+    .logo{
+        width: 20px;
+    }
+    .logo-area{
+        display: flex;
+        gap: 20px;
+    }
+    
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>This is Header</h1>
+
+    </div>
+    <div >
+        <ul class="menu-bar">
+            <a href="/index.html"><li>Home</li></a>
+            <a href="/Login.html"><li>Sign In</li></a>
+            <a href="/Register.html"><li>Sign Up</li></a>
+            <a href="/Services.html"><li>Services</li></a>
+            <a href="/About.html"><li>About</li></a>
+            <a href="/Contact.html"><li>Contact</li></a>
+        </ul>
+    </div>
+    <div class="main">
+    <div class="main-content">
+        
+        <h3>This is about page</h3>
+    </div>
+   
+    </div>
+
+    <div class="footer">
+        <div class="footer-text">
+            <h4>All Right © 2025</h4>
+        </div>
+        <div class="logo-area">
+            <img class="logo" src="/instagram.png" alt="">
+            <img class="logo" src="/facebook.png" alt="">
+            <img class="logo" src="/twitter.png" alt="">
+            <img class="logo" src="/whatsapp.png" alt="">
+        </div>
+    </div>
+</body>
+</html>
