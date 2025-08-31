@@ -1,0 +1,442 @@
+* {
+        margin: 0;
+        padding: 0;
+        }
+    .header {
+        background: skyblue;
+        padding: 30px;
+        text-align: center;
+        font-size: large;
+        font-family: Arial, Helvetica, sans-serif;
+
+
+    }
+    .footer {
+        background: skyblue;
+        padding: 70px;
+        font-family: Arial, Helvetica, sans-serif;
+        display: flex;
+        justify-content:space-between;
+
+
+    }
+    .menu-bar{
+        background: green;
+        display: flex;              
+        list-style: none;           
+        margin: 0;                 
+        padding: 0           
+        gap: 10px;
+        justify-content: center;
+    }
+    .menu-bar a{
+        text-decoration: none;
+    }
+    .menu-bar li{
+        
+        color: white;
+        padding: 10px 15px;
+        border-radius: 5px;
+    }
+    .main{
+        display: flex;
+        height: auto;
+        width: 100%;
+        justify-content: center;
+    }
+    .main-content{
+        display: flex;
+        justify-content: center;
+        padding: 50px;
+    }
+    .main-index{
+        display: flex;
+        height: 400px;
+    }
+    .left-content {
+        width: 30%;
+        background:lightgray;
+        text-align: center;
+
+    }
+    .main-content-index{
+        width: 70%;
+        margin: 10px;
+        overflow: hidden;
+        
+        
+    }
+    .img{
+        width: 200px;
+    }
+    .logo{
+        width: 20px;
+    }
+    .logo-area{
+        display: flex;
+        gap: 20px;
+    }
+
+    .signup-container {
+      background: #fff;
+      padding: 30px 25px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      width: 320px;
+      text-align: center;
+    }
+
+    .signup-container h2 {
+      margin-bottom: 20px;
+      color: #333;
+    }
+
+    .signup-container input {
+      width: 100%;
+      padding: 10px;
+      margin: 8px 0;
+      border: 1px solid #ddd;
+      border-radius: 5px;
+      outline: none;
+      font-size: 14px;
+    }
+
+    .signup-container input:focus {
+      border-color: #28a745;
+    }
+
+    .signup-container button {
+      width: 100%;
+      padding: 10px;
+      margin-top: 10px;
+      background: #28a745;
+      border: none;
+      border-radius: 5px;
+      color: #fff;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .signup-container button:hover {
+      background: #1e7e34;
+    }
+
+    .signup-container p {
+      margin-top: 15px;
+      font-size: 14px;
+    }
+
+    .signup-container a {
+      color: #28a745;
+      text-decoration: none;
+    }
+
+    .signup-container a:hover {
+      text-decoration: underline;
+    }
+
+    .login-container {
+      background: #fff;
+      padding: 30px 25px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      width: 300px;
+      text-align: center;
+    }
+
+    .login-container h2 {
+      margin-bottom: 20px;
+      color: #333;
+    }
+
+    .login-container input {
+      width: 100%;
+      padding: 10px;
+      margin: 8px 0;
+      border: 1px solid #ddd;
+      border-radius: 5px;
+      outline: none;
+      font-size: 14px;
+    }
+
+    .login-container input:focus {
+      border-color: #007bff;
+    }
+
+    .login-container button {
+      width: 100%;
+      padding: 10px;
+      margin-top: 10px;
+      background: #007bff;
+      border: none;
+      border-radius: 5px;
+      color: #fff;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .login-container button:hover {
+      background: #0056b3;
+    }
+
+    .login-container p {
+      margin-top: 15px;
+      font-size: 14px;
+    }
+
+    .login-container a {
+      color: #007bff;
+      text-decoration: none;
+    }
+
+    .login-container a:hover {
+      text-decoration: underline;
+    }
+
+    .container {
+      width: 80%;
+      max-width: 1000px;
+      margin: 50px auto;
+      display: flex;
+      gap: 40px;
+      flex-wrap: wrap;
+    }
+
+    .contact-info, .contact-form {
+      flex: 1;
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    .contact-info h2, .contact-form h2 {
+      margin-bottom: 15px;
+      color: #222;
+    }
+
+    .contact-info p {
+      margin: 10px 0;
+      line-height: 1.6;
+    }
+
+    .contact-info p strong {
+      color: #007BFF;
+    }
+
+    .contact-form form {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .contact-form label {
+      margin: 10px 0 5px;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+      padding: 10px;
+      border: 1px solid #ddd;
+      border-radius: 5px;
+      outline: none;
+      transition: border 0.3s;
+    }
+
+    .contact-form input:focus,
+    .contact-form textarea:focus {
+      border-color: #007BFF;
+    }
+
+    .contact-form button {
+      margin-top: 15px;
+      padding: 12px;
+      background: #007BFF;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .contact-form button:hover {
+      background: #0056b3;
+    }
+
+    @media(max-width: 768px) {
+      .container {
+        flex-direction: column;
+      }
+    }
+
+    .services-section {
+      width: 90%;
+      max-width: 1200px;
+      margin: 50px auto;
+      text-align: center;
+    }
+
+    .services-section h1 {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+      color: #222;
+    }
+
+    .services-section p {
+      margin-bottom: 40px;
+      color: #555;
+    }
+
+    .service-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .service-box {
+      background: #fff;
+      padding: 30px 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .service-box:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+    }
+
+    .service-icon {
+      font-size: 40px;
+      margin-bottom: 15px;
+      color: #007BFF;
+    }
+
+    .service-box h3 {
+      margin-bottom: 10px;
+      font-size: 1.4rem;
+      color: #222;
+    }
+
+    .service-box p {
+      color: #555;
+      font-size: 0.95rem;
+    }
+    
+
+    .about-section {
+      width: 90%;
+      max-width: 1200px;
+      margin: 50px auto;
+      text-align: center;
+    }
+
+    .about-section h1 {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+      color: #222;
+    }
+
+    .about-section p {
+      margin-bottom: 30px;
+      color: #555;
+      font-size: 1rem;
+    }
+
+    .about-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 30px;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .about-img {
+      flex: 1 1 300px;
+    }
+
+    .about-img img {
+      width: 100%;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    .about-content {
+      flex: 1 1 400px;
+      text-align: left;
+    }
+
+    .about-content h2 {
+      font-size: 1.8rem;
+      margin-bottom: 15px;
+      color: #007BFF;
+    }
+
+    .about-content p {
+      margin-bottom: 15px;
+      color: #444;
+    }
+
+    .mission-vision {
+      margin: 50px 0;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .mv-box {
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    .mv-box h3 {
+      margin-bottom: 10px;
+      color: #007BFF;
+    }
+
+    /* Team Section */
+    .team-section {
+      margin: 50px 0;
+    }
+
+    .team-section h2 {
+      margin-bottom: 20px;
+      font-size: 2rem;
+      color: #222;
+    }
+
+    .team-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .team-member {
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    .team-member img {
+      width: 100px;
+      height: 100px;
+      object-fit: cover;
+      border-radius: 50%;
+      margin-bottom: 15px;
+    }
+
+    .team-member h4 {
+      margin-bottom: 5px;
+      color: #222;
+    }
+
+    .team-member p {
+      color: #555;
+      font-size: 0.9rem;
+    }
+    
